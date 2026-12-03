@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Kwanda Technologies</title>
+  <desc id="desc">KT monogram and Kwanda Technologies wordmark</desc>
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="204" height="204" rx="48" fill="#100d27" stroke="#8b5cf6" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M58 55h25v48l43-48h31l-47 53 50 57h-33l-44-50v50H58z" fill="url(#mark)"/>
+  <path d="M135 83h53v21h-16v61h-23v-61h-14z" fill="#60a5fa"/>
+  <text x="250" y="112" fill="#ffffff" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="2">KWANDA</text>
+  <text x="254" y="163" fill="url(#letters)" font-family="Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="8">TECHNOLOGIES</text>
+</svg>

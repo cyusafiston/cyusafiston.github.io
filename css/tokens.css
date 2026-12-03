@@ -1,0 +1,318 @@
+/* =====================================================
+   CYUSA EDDY FISTON — PORTFOLIO DESIGN SYSTEM
+   Mansion Blueprint v1.0
+   File: css/tokens.css
+
+   Direction:
+   Warm Editorial + Modern Architecture
+
+   Typography:
+   DM Serif Display + Manrope
+
+   Primary accent:
+   Forest Green
+
+   Secondary accent:
+   Terracotta
+   ===================================================== */
+
+
+/* =====================================================
+   01. GLOBAL COLOUR SYSTEM
+   ===================================================== */
+
+:root {
+
+  /* ----- Primary backgrounds ----- */
+
+  --color-background: #F5F4EF;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #E9ECE6;
+  --color-surface-muted: #EFF0EB;
+
+  /* ----- Dark surfaces ----- */
+
+  --color-dark: #17221F;
+  --color-dark-soft: #202C28;
+  --color-dark-elevated: #293732;
+
+  /* ----- Brand colours ----- */
+
+  --color-primary: #236456;
+  --color-primary-hover: #194D42;
+  --color-primary-soft: #E3ECE8;
+  --color-primary-contrast: #FFFFFF;
+
+  --color-secondary: #B66E4F;
+  --color-secondary-hover: #99583D;
+  --color-secondary-soft: #F3E7E0;
+  /* Compatibility aliases for component accents */
+  --color-accent-hover: var(--color-secondary-hover);
+  --color-accent-soft: var(--color-secondary-soft);
+
+  /* ----- Typography colours ----- */
+
+  --color-text: #17221F;
+  --color-text-secondary: #64716B;
+  --color-text-muted: #858E88;
+  --color-text-inverse: #F5F4EF;
+  --color-text-inverse-muted: #C3CDC6;
+
+  /* ----- Borders ----- */
+
+  --color-border: #D9DED8;
+  --color-border-strong: #BEC8BF;
+  --color-border-inverse: rgba(245, 244, 239, 0.18);
+
+  /* ----- Feedback colours ----- */
+
+  --color-success: #28734E;
+  --color-warning: #A66A24;
+  --color-danger: #B4443E;
+  --color-info: #3F6E7D;
+
+  /* ----- Focus and accessibility ----- */
+
+  --color-focus: #236456;
+  --focus-ring: 0 0 0 3px rgba(35, 100, 86, 0.24);
+
+
+  /* =================================================
+     02. TYPOGRAPHY SYSTEM
+     ================================================= */
+
+  --font-display:
+    "DM Serif Display",
+    Georgia,
+    serif;
+
+  --font-body:
+    "Manrope",
+    "Segoe UI",
+    sans-serif;
+
+  --font-mono:
+    "SFMono-Regular",
+    Consolas,
+    monospace;
+
+  /* Responsive display sizes */
+
+  --text-hero:
+    clamp(3.5rem, 7.2vw, 6rem);
+
+  --text-page-title:
+    clamp(2.8rem, 5.5vw, 4.5rem);
+
+  --text-section-title:
+    clamp(2.25rem, 4vw, 3.25rem);
+
+  --text-project-title:
+    clamp(1.9rem, 3vw, 2.75rem);
+
+  --text-heading:
+    clamp(1.25rem, 2vw, 1.5rem);
+
+  --text-subheading: 1.125rem;
+  --text-body-large: 1.0625rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-caption: 0.8125rem;
+  --text-label: 0.75rem;
+
+  /* Line heights */
+
+  --leading-tight: 1.05;
+  --leading-heading: 1.2;
+  --leading-normal: 1.65;
+  --leading-relaxed: 1.8;
+
+  /* Letter spacing */
+
+  --tracking-tight: -0.04em;
+  --tracking-heading: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+
+
+  /* =================================================
+     03. SPACING SYSTEM
+     ================================================= */
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-28: 7rem;
+  --space-32: 8rem;
+
+  /* Section spacing */
+
+  --section-space-desktop: 8rem;
+  --section-space-tablet: 6rem;
+  --section-space-mobile: 4.5rem;
+
+  /* Layout widths */
+
+  --container-width: 1320px;
+  --container-gutter: 5vw;
+  --content-width: 760px;
+  --reading-width: 680px;
+
+
+  /* =================================================
+     04. BORDER SYSTEM
+     ================================================= */
+
+  --border-width: 1px;
+  --border-standard: 1px solid var(--color-border);
+  --border-strong: 1px solid var(--color-border-strong);
+
+  --radius-small: 6px;
+  --radius-control: 8px;
+  --radius-card: 14px;
+  --radius-large: 18px;
+  --radius-image: 12px;
+  --radius-round: 50%;
+
+
+  /* =================================================
+     05. SHADOW SYSTEM
+     ================================================= */
+
+  --shadow-soft:
+    0 4px 18px rgba(23, 34, 31, 0.045);
+
+  --shadow-card:
+    0 12px 32px rgba(23, 34, 31, 0.065);
+
+  --shadow-elevated:
+    0 20px 48px rgba(23, 34, 31, 0.10);
+  /* Interactive card elevation */
+  --shadow-card-hover: var(--shadow-elevated);
+
+  --shadow-focus:
+    0 0 0 3px rgba(35, 100, 86, 0.18);
+
+
+  /* =================================================
+     06. ANIMATION SYSTEM
+     ================================================= */
+
+  --duration-fast: 160ms;
+  --duration-normal: 260ms;
+  --duration-slow: 420ms;
+
+  --ease-standard: ease;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-gentle: cubic-bezier(0.2, 0.65, 0.3, 1);
+
+  --transition-colors:
+    color var(--duration-fast) ease,
+    background-color var(--duration-fast) ease,
+    border-color var(--duration-fast) ease;
+
+  --transition-transform:
+    transform var(--duration-normal) var(--ease-smooth);
+
+  --transition-standard:
+    all var(--duration-normal) var(--ease-smooth);
+  /* Component transition aliases */
+  --transition-fast:
+    all var(--duration-fast) var(--ease-smooth);
+
+  --transition-base: var(--transition-standard);
+
+
+  /* =================================================
+     07. LAYERING SYSTEM
+     ================================================= */
+
+  --z-base: 1;
+  --z-content: 5;
+  --z-navigation: 100;
+  --z-dropdown: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+
+
+  /* =================================================
+     08. CONTROL DIMENSIONS
+     ================================================= */
+
+  --button-height: 48px;
+  --button-height-small: 40px;
+  --input-height: 50px;
+  /* Standardized component control heights */
+  --control-height-sm: var(--button-height-small);
+  --control-height-md: var(--button-height);
+  --control-height-lg: var(--input-height);
+
+  --navigation-height: 76px;
+
+  /* =================================================
+     09. COLOUR SCHEME
+     ================================================= */
+
+  color-scheme: light;
+
+}
+
+
+/* =====================================================
+   10. DARK SECTION TOKENS
+
+   Used by selected dark architectural sections.
+   The overall website remains light.
+   ===================================================== */
+
+[data-theme="dark"] {
+
+  --color-background: #17221F;
+  --color-surface: #202C28;
+  --color-surface-soft: #293732;
+  --color-surface-muted: #293732;
+
+  --color-text: #F5F4EF;
+  --color-text-secondary: #C3CDC6;
+  --color-text-muted: #9DAAA1;
+
+  --color-border: rgba(245, 244, 239, 0.18);
+  --color-border-strong: rgba(245, 244, 239, 0.30);
+
+  --color-primary: #78A99A;
+  --color-primary-hover: #94BCAF;
+  --color-primary-contrast: #17221F;
+
+  --color-secondary: #D39778;
+  --color-secondary-hover: #E2AB8F;
+  --color-secondary-soft: #49382F;
+
+  color-scheme: dark;
+
+}
+
+
+/* =====================================================
+   11. REDUCED MOTION
+
+   Respect visitors who request less animation.
+   ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-normal: 0.01ms;
+    --duration-slow: 0.01ms;
+  }
+
+}

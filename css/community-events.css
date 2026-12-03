@@ -1,0 +1,804 @@
+/* ==========================================================
+   COMMUNITY & EVENTS — Section 05
+   Warm Architectural Editorial design
+   Scope: Community section components only
+   ========================================================== */
+
+.home-community {
+  position: relative;
+}
+
+.community-events {
+  display: grid;
+  gap: clamp(2rem, 4vw, 3.5rem);
+}
+
+.community-events__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(260px, 0.85fr);
+  align-items: stretch;
+  gap: clamp(1.25rem, 3vw, 2rem);
+}
+
+/* Shared card structure */
+
+.community-event-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-border, #D9DED8);
+  border-radius: 1.15rem;
+  background: var(--color-surface, #FFFFFF);
+  box-shadow: 0 12px 36px rgb(23 34 31 / 5%);
+}
+
+.community-event-card__media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--color-surface-soft, #E9ECE6);
+}
+
+.community-event-card__media img,
+.community-event-card__media video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.community-event-card__media img {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 700ms ease;
+}
+
+.community-event-card__media img.is-active {
+  opacity: 1;
+}
+
+.community-event-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.community-event-card__eyebrow {
+  margin: 0;
+  color: var(--color-primary, #236456);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.community-event-card__title {
+  margin: 0;
+  color: var(--color-dark, #17221F);
+  font-family: var(--font-display, Georgia, serif);
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  font-weight: 400;
+  line-height: 1.18;
+}
+
+.community-event-card__description {
+  max-width: 58ch;
+  margin: 0;
+  color: var(--color-text-secondary, #64716B);
+  font-size: 0.96rem;
+  line-height: 1.75;
+}
+
+.community-event-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1rem;
+  margin-top: auto;
+  color: var(--color-text-secondary, #64716B);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.community-event-card__meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Interactive AFSF story card */
+
+.community-event-card--story .community-event-card__media {
+  aspect-ratio: 16 / 10;
+}
+
+.community-story__slides {
+  position: absolute;
+  inset: 0;
+}
+
+.community-story__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 700ms ease;
+}
+
+.community-story__slide.is-active {
+  opacity: 1;
+}
+
+.community-story__slide img,
+.community-story__slide video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.community-story__caption {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 2;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  padding: 0.55rem 0.8rem;
+  border: 1px solid rgb(255 255 255 / 25%);
+  border-radius: 0.45rem;
+  background: rgb(23 34 31 / 76%);
+  color: #FFFFFF;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  backdrop-filter: blur(8px);
+}
+
+.community-story__indicators {
+  position: absolute;
+  z-index: 3;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.community-story__indicator {
+  display: block;
+  width: 0.48rem;
+  height: 0.48rem;
+  padding: 0;
+  border: 1px solid #FFFFFF;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 45%);
+  cursor: pointer;
+  transition: width 200ms ease, background-color 200ms ease;
+}
+
+.community-story__indicator[aria-current="true"] {
+  width: 1.35rem;
+  border-radius: 999px;
+  background: #FFFFFF;
+}
+
+.community-story__open {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 2.8rem;
+  margin-top: 0.5rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--color-primary, #236456);
+  border-radius: 0.45rem;
+  background: var(--color-primary, #236456);
+  color: #FFFFFF;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.community-story__open:hover {
+  border-color: var(--color-dark, #17221F);
+  background: var(--color-dark, #17221F);
+  transform: translateY(-1px);
+}
+
+/* Leadership & Recognition — visual-only second card */
+
+.community-event-card--feature .community-event-card__media {
+  aspect-ratio: 4 / 3;
+}
+
+.community-event-card--feature .community-event-card__content {
+  padding: clamp(1.1rem, 2vw, 1.6rem);
+}
+
+.community-event-card--feature .community-event-card__title {
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+}
+
+/* Accessible focus indicators */
+
+.community-events button:focus-visible,
+.community-events a:focus-visible,
+.community-event-dialog button:focus-visible {
+  outline: 3px solid var(--color-secondary, #B66E4F);
+  outline-offset: 4px;
+}
+
+/* Event detail dialog */
+
+.community-event-dialog {
+  width: min(900px, calc(100% - 2rem));
+  max-width: 900px;
+  max-height: min(90vh, 850px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--color-border, #D9DED8);
+  border-radius: 1rem;
+  background: var(--color-surface, #FFFFFF);
+  color: var(--color-text, #17221F);
+  box-shadow: 0 24px 90px rgb(0 0 0 / 25%);
+}
+
+.community-event-dialog::backdrop {
+  background: rgb(13 22 19 / 72%);
+  backdrop-filter: blur(4px);
+}
+
+.community-event-dialog__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+  min-height: 420px;
+}
+
+.community-event-dialog__gallery {
+  position: relative;
+  min-width: 0;
+  min-height: 420px;
+  overflow: hidden;
+  background: var(--color-dark, #17221F);
+}
+
+.community-event-dialog__gallery .community-story__slide {
+  display: none;
+}
+
+.community-event-dialog__gallery .community-story__slide.is-active {
+  display: block;
+}
+
+.community-event-dialog__gallery img,
+.community-event-dialog__gallery video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+}
+
+.community-event-dialog__gallery-controls {
+  position: absolute;
+  z-index: 3;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  pointer-events: none;
+}
+
+.community-event-dialog__gallery-controls button {
+  display: inline-flex;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(255 255 255 / 45%);
+  border-radius: 50%;
+  background: rgb(23 34 31 / 78%);
+  color: #FFFFFF;
+  font-size: 1.2rem;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.community-event-dialog__gallery-controls button:hover {
+  background: var(--color-primary, #236456);
+}
+
+.community-event-dialog__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: clamp(1.4rem, 3vw, 2.25rem);
+}
+
+.community-event-dialog__close {
+  position: absolute;
+  z-index: 5;
+  top: 0.85rem;
+  right: 0.85rem;
+  display: inline-flex;
+  width: 2.65rem;
+  height: 2.65rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border, #D9DED8);
+  border-radius: 50%;
+  background: var(--color-surface, #FFFFFF);
+  color: var(--color-dark, #17221F);
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+
+.community-event-dialog__close:hover {
+  background: var(--color-surface-soft, #E9ECE6);
+}
+
+.community-event-dialog__eyebrow {
+  margin: 0;
+  color: var(--color-primary, #236456);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.community-event-dialog__title {
+  margin: 0;
+  color: var(--color-dark, #17221F);
+  font-family: var(--font-display, Georgia, serif);
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.community-event-dialog__text {
+  margin: 0;
+  color: var(--color-text-secondary, #64716B);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.community-event-dialog__details {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0;
+}
+
+.community-event-dialog__details div {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.community-event-dialog__details dt {
+  color: var(--color-text-secondary, #64716B);
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.community-event-dialog__details dd {
+  margin: 0;
+  color: var(--color-dark, #17221F);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.community-event-dialog__highlights {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--color-text-secondary, #64716B);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* Future video slides */
+
+.community-story__slide video {
+  background: #000000;
+}
+
+/* Responsive layout */
+
+@media (max-width: 760px) {
+  .community-events__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .community-event-card--story .community-event-card__media {
+    aspect-ratio: 4 / 3;
+  }
+
+  .community-event-card--feature .community-event-card__media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .community-event-dialog {
+    width: min(560px, calc(100% - 1rem));
+    max-height: 94vh;
+  }
+
+  .community-event-dialog__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .community-event-dialog__gallery {
+    min-height: 260px;
+    aspect-ratio: 16 / 10;
+  }
+
+  .community-event-dialog__gallery img,
+  .community-event-dialog__gallery video {
+    min-height: 260px;
+  }
+
+  .community-event-dialog__content {
+    padding: 1.25rem;
+  }
+
+  .community-event-dialog__close {
+    position: fixed;
+    top: max(1rem, env(safe-area-inset-top));
+    right: max(1rem, env(safe-area-inset-right));
+  }
+}
+
+@media (max-width: 420px) {
+  .community-event-card__content {
+    padding: 1.1rem;
+  }
+
+  .community-story__indicators {
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+
+  .community-event-dialog__gallery {
+    min-height: 220px;
+  }
+
+  .community-event-dialog__gallery img,
+  .community-event-dialog__gallery video {
+    min-height: 220px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .community-events *,
+  .community-events *::before,
+  .community-events *::after,
+  .community-event-dialog *,
+  .community-event-dialog *::before,
+  .community-event-dialog *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .community-story__open:hover {
+    transform: none;
+  }
+}
+
+/* COMMUNITY CARD ALIGNMENT FIX — 2026-12-03 */
+
+/* Matching two-column editorial cards */
+.community-events__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.community-event-card,
+.community-event-card--story,
+.community-event-card--feature {
+  display: flex;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.community-story__media,
+.community-event-card__image {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 16 / 10;
+  flex: 0 0 auto;
+  overflow: hidden;
+  background: var(--color-surface-soft, #E9ECE6);
+}
+
+/* Keep the slideshow filling its shared media frame */
+.community-story__slides {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.community-story__slide {
+  width: 100%;
+  height: 100%;
+}
+
+/* Keep faces higher in the homepage image frame */
+.community-story__media img,
+.community-story__media video,
+.community-event-card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+/* Matching white editorial text panels */
+.community-event-card__content {
+  display: flex;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0.85rem;
+  overflow: visible;
+  padding: clamp(1.35rem, 2.5vw, 2rem);
+  padding-bottom: clamp(1.75rem, 3vw, 2.25rem);
+  background: #ffffff;
+}
+
+/* Remove any inherited paragraph clipping or line clamps */
+.community-event-card__content p {
+  display: block;
+  height: auto;
+  max-height: none;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: initial;
+  white-space: normal;
+}
+
+.community-event-card__content > p {
+  margin-block: 0;
+}
+
+.community-event-card__content h3 {
+  margin-block: 0;
+}
+
+.community-story__open {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+/* Modal photographs must remain completely visible */
+.community-event-dialog__gallery img,
+.community-event-dialog__gallery video {
+  object-fit: contain;
+  object-position: center;
+  background: #17221F;
+}
+
+/* Keep the two cards aligned on narrower screens */
+@media (max-width: 760px) {
+  .community-events__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .community-event-card {
+    height: auto;
+  }
+}
+
+/* END COMMUNITY CARD ALIGNMENT FIX */
+
+/* MADDIE PHOTO FOCAL POSITION FIX */
+.community-story__media img[src*="with-maddie.jpg"] {
+    object-position: center top;
+}
+
+/* AFSF MODAL VIEWPORT AND PANEL FIX */
+.community-event-dialog {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  height: min(620px, 85vh);
+  max-width: 1020px;
+  max-height: 85vh;
+  overflow: hidden;
+}
+
+.community-event-dialog__inner {
+  height: 100%;
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.community-event-dialog__gallery {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.community-event-dialog__gallery img,
+.community-event-dialog__gallery video {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.community-event-dialog__content {
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Keep the complete dialog usable on smaller screens */
+@media (max-width: 760px) {
+  .community-event-dialog {
+    width: calc(100% - 1rem);
+    height: min(620px, 85vh);
+    max-height: 85vh;
+    overflow: hidden;
+  }
+
+  .community-event-dialog__inner {
+    height: 100%;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(180px, 42%) minmax(0, 1fr);
+  }
+
+  .community-event-dialog__gallery {
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+
+  .community-event-dialog__gallery img,
+  .community-event-dialog__gallery video {
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+
+  .community-event-dialog__content {
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+}
+/* END AFSF MODAL VIEWPORT AND PANEL FIX */
+
+/* AFSF COMMANDING DESKTOP MODAL AND SLIDE COUNTER */
+
+.community-event-dialog__section-eyebrow {
+  margin: 0;
+  color: var(--color-primary, #236456);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.community-event-dialog__text {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.community-event-dialog__details dd {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.community-event-dialog__highlights {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.community-event-dialog__highlights li {
+  line-height: 1.65;
+}
+
+.community-event-dialog__counter {
+  display: inline-flex;
+  min-width: 4.25rem;
+  min-height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid rgb(255 255 255 / 40%);
+  border-radius: 999px;
+  background: rgb(23 34 31 / 88%);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.community-event-dialog__gallery-controls {
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+@media (min-width: 761px) {
+  .community-event-dialog {
+    box-sizing: border-box;
+    width: min(1240px, 95vw);
+    height: min(760px, 90vh);
+    max-width: none;
+    max-height: 90vh;
+    overflow: hidden;
+  }
+
+  .community-event-dialog__inner {
+    height: 100%;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-rows: minmax(0, 1fr);
+  }
+
+  .community-event-dialog__gallery {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .community-event-dialog__gallery img,
+  .community-event-dialog__gallery video {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+
+  .community-event-dialog__content {
+    min-height: 0;
+    padding: clamp(36px, 3.2vw, 44px);
+    gap: 1.2rem;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .community-event-dialog__title {
+    font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+    line-height: 1.15;
+  }
+}
+
+/* END AFSF COMMANDING DESKTOP MODAL AND SLIDE COUNTER */

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 220 220"
+     role="img"
+     aria-labelledby="kwanda-title kwanda-desc">
+  <title id="kwanda-title">Kwanda Technologies</title>
+  <desc id="kwanda-desc">Forest green square monogram with warm canvas KT lettering.</desc>
+  <rect x="8" y="8" width="204" height="204" rx="48"
+        fill="#236456" stroke="#194D42" stroke-width="3"/>
+  <path d="M58 55h25v48l43-48h31l-47 53 50 57h-33l-44-50v50H58z"
+        fill="#F5F4EF"/>
+  <path d="M135 83h53v21h-16v61h-23v-61h-14z"
+        fill="#F5F4EF"/>
+</svg>

@@ -1,0 +1,84 @@
+/* =====================================================
+   CYUSA EDDY FISTON — PORTFOLIO
+   SCROLL REVEAL INTERACTIONS
+   Progressive enhancement: visible by default
+   ===================================================== */
+
+/*
+ * Reveal styles activate only after JavaScript confirms
+ * IntersectionObserver support and motion is permitted.
+ */
+
+html.reveal-ready [data-reveal="up"],
+html.reveal-ready [data-reveal="fade"] {
+  opacity: 0;
+  transition:
+    opacity var(--duration-slow) var(--ease-smooth);
+}
+
+/* Upward glide is isolated to elements without hover transforms. */
+
+html.reveal-ready [data-reveal="up"] {
+  transform: translateY(16px);
+  transition:
+    opacity var(--duration-slow) var(--ease-smooth),
+    transform var(--duration-slow) var(--ease-smooth);
+}
+
+/* Revealed elements become visible. */
+
+html.reveal-ready [data-reveal].is-revealed {
+  opacity: 1;
+}
+
+html.reveal-ready [data-reveal="up"].is-revealed {
+  transform: translateY(0);
+}
+
+/*
+ * Focus cards use opacity only.
+ * Their existing hover transform remains untouched.
+ */
+
+html.reveal-ready .focus-card[data-reveal="fade"] {
+  transition:
+    opacity var(--duration-slow) var(--ease-smooth);
+}
+
+html.reveal-ready .focus-card:nth-child(2) {
+  transition-delay: 70ms;
+}
+
+html.reveal-ready .focus-card:nth-child(3) {
+  transition-delay: 140ms;
+}
+
+html.reveal-ready .focus-card:nth-child(4) {
+  transition-delay: 210ms;
+}
+
+html.reveal-ready .focus-card:nth-child(5) {
+  transition-delay: 280ms;
+}
+
+/* Restrained stagger for the experience timeline. */
+
+html.reveal-ready .experience-preview__item:nth-child(2) {
+  transition-delay: 90ms;
+}
+
+html.reveal-ready .experience-preview__item:nth-child(3) {
+  transition-delay: 180ms;
+}
+
+/* Always honour reduced-motion preferences. */
+
+@media (prefers-reduced-motion: reduce) {
+  html.reveal-ready [data-reveal],
+  html.reveal-ready [data-reveal].is-revealed {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    transition-delay: 0ms !important;
+  }
+}

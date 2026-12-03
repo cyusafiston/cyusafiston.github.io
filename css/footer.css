@@ -1,0 +1,411 @@
+/* =====================================================
+   CYUSA EDDY FISTON — PORTFOLIO
+   File: css/footer.css
+
+   Mansion Blueprint v1.0
+   Warm Architectural Editorial
+   ===================================================== */
+
+
+/* =====================================================
+   01. FOOTER FOUNDATION
+   ===================================================== */
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-dark);
+  color: var(--color-text-inverse);
+}
+
+.site-footer__inner {
+  width: min(
+    var(--container-width),
+    calc(100% - (var(--container-gutter) * 2))
+  );
+  margin-inline: auto;
+}
+
+
+/* =====================================================
+   02. CLOSING STATEMENT
+   ===================================================== */
+
+.site-footer__closing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: var(--space-10);
+  padding-block: var(--section-space-desktop);
+  border-bottom: 1px solid var(--color-border-inverse);
+}
+
+.site-footer__eyebrow {
+  display: inline-block;
+  margin-bottom: var(--space-5);
+  color: #94BCAF;
+  font-family: var(--font-body);
+  font-size: var(--text-label);
+  font-weight: 800;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.site-footer__headline {
+  max-width: 760px;
+  margin: 0;
+  color: var(--color-text-inverse);
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 6vw, 5.5rem);
+  font-weight: 400;
+  letter-spacing: var(--tracking-tight);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+}
+
+.site-footer__headline em {
+  color: #94BCAF;
+  font-weight: 400;
+}
+
+.site-footer__intro {
+  max-width: 520px;
+  margin-top: var(--space-5);
+  color: var(--color-text-inverse-muted);
+  font-size: var(--text-body-large);
+  line-height: var(--leading-relaxed);
+}
+
+.site-footer__cta {
+  display: inline-flex;
+  min-height: var(--control-height-lg);
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding-inline: var(--space-6);
+  border: 1px solid #94BCAF;
+  border-radius: var(--radius-control);
+  background: #78A99A;
+  color: var(--color-dark);
+  font-size: var(--text-small);
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-fast) var(--ease-standard),
+    border-color var(--duration-fast) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard);
+}
+
+.site-footer__cta:hover {
+  border-color: #B4D2C7;
+  background: #B4D2C7;
+  transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   03. FOOTER INFORMATION GRID
+   ===================================================== */
+
+.site-footer__main {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.5fr) repeat(2, minmax(150px, 0.8fr)) minmax(190px, 1fr);
+  gap: var(--space-10);
+  padding-block: var(--space-16);
+}
+
+.site-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  color: var(--color-text-inverse);
+  text-decoration: none;
+}
+
+.site-footer__brand-mark {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.site-footer__brand-name {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.site-footer__description {
+  max-width: 290px;
+  color: var(--color-text-inverse-muted);
+  font-size: var(--text-small);
+  line-height: var(--leading-relaxed);
+}
+
+.site-footer__heading {
+  margin: 0 0 var(--space-5);
+  color: var(--color-text-inverse);
+  font-family: var(--font-body);
+  font-size: var(--text-small);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.site-footer__list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer__link {
+  color: var(--color-text-inverse-muted);
+  font-size: var(--text-small);
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.site-footer__link:hover {
+  color: #94BCAF;
+}
+
+
+/* =====================================================
+   04. SOCIAL LINKS
+   ===================================================== */
+
+.site-footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.site-footer__social-link {
+  display: inline-flex;
+  min-width: 40px;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2);
+  border: 1px solid var(--color-border-inverse);
+  border-radius: var(--radius-control);
+  color: var(--color-text-inverse-muted);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    color var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard),
+    border-color var(--duration-fast) var(--ease-standard);
+}
+
+.site-footer__social-link:hover {
+  border-color: #78A99A;
+  background: rgba(120, 169, 154, 0.12);
+  color: #B4D2C7;
+}
+
+
+/* =====================================================
+   05. FOOTER BOTTOM BAR
+   ===================================================== */
+
+.site-footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--color-border-inverse);
+}
+
+.site-footer__copyright,
+.site-footer__signature {
+  margin: 0;
+  color: var(--color-text-inverse-muted);
+  font-size: var(--text-caption);
+  line-height: 1.6;
+}
+
+.site-footer__signature {
+  text-align: right;
+}
+
+
+/* =====================================================
+   06. ACCESSIBILITY
+   ===================================================== */
+
+.site-footer a:focus-visible {
+  border-radius: var(--radius-small);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(148, 188, 175, 0.55);
+}
+
+
+/* =====================================================
+   07. RESPONSIVE FOOTER
+   ===================================================== */
+
+@media (max-width: 960px) {
+
+  .site-footer__closing {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: var(--space-6);
+    padding-block: var(--section-space-tablet);
+  }
+
+  .site-footer__main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-10) var(--space-8);
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .site-footer__closing {
+    padding-block: var(--section-space-mobile);
+  }
+
+  .site-footer__headline {
+    font-size: clamp(2.6rem, 12vw, 4rem);
+  }
+
+  .site-footer__intro {
+    font-size: var(--text-body);
+  }
+
+  .site-footer__main {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8) var(--space-5);
+    padding-block: var(--space-12);
+  }
+
+  .site-footer__brand-column {
+    grid-column: 1 / -1;
+  }
+
+  .site-footer__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .site-footer__signature {
+    text-align: left;
+  }
+
+}
+
+
+@media (max-width: 360px) {
+
+  .site-footer__main {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer__brand-column {
+    grid-column: auto;
+  }
+
+}
+
+
+/* =====================================================
+   08. REDUCED MOTION
+   ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .site-footer__cta,
+  .site-footer__link,
+  .site-footer__social-link {
+    transition: none;
+  }
+
+}
+
+/* =====================================================
+   MANSION BLUEPRINT — FOOTER REFINEMENTS 2026-11-28
+   Three-column footer and visual refinements
+   ===================================================== */
+
+.site-footer__main {
+  grid-template-columns:
+    minmax(220px, 1.4fr)
+    repeat(2, minmax(150px, 0.8fr));
+}
+
+.site-footer__brand-column,
+.site-footer__column {
+  min-width: 0;
+}
+
+.site-footer .site-brand__mark {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  object-fit: contain;
+}
+
+/* Muted footer text with accessible contrast on the dark surface. */
+.site-footer__eyebrow,
+.site-footer__intro,
+.site-footer__description,
+.site-footer__link,
+.site-footer__bottom p {
+  color: #A3B1AC;
+}
+
+/* Compact return-to-top action. */
+.site-footer__cta {
+  min-height: 40px;
+  padding: 0 1rem;
+  font-size: var(--text-caption);
+}
+
+/* =====================================================
+   MANSION BLUEPRINT — RESPONSIVE FOOTER CASCADE FIX 2026-11-28
+   Keep desktop grid refinements from overriding mobile layouts.
+   ===================================================== */
+
+@media (max-width: 960px) {
+  .site-footer__main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .site-footer__main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 360px) {
+  .site-footer__main {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* MANSION REFINEMENT — FOOTER BRAND MARK AND DESCRIPTOR */
+.site-footer .site-brand__mark {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  object-fit: cover;
+  object-position: left center;
+}
+
+.site-footer .site-brand__descriptor {
+  color: #A3B1AC;
+}

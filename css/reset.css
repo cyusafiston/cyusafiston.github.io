@@ -1,0 +1,154 @@
+/* ==========================================================
+   CYUSA EDDY FISTON — PORTFOLIO
+   File: reset.css
+   Purpose: Consistent, accessible browser defaults
+   Design system: Mansion Blueprint v1.0
+   ========================================================== */
+
+/* 1. Predictable box model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove inconsistent browser spacing */
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 3. Media elements */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+img {
+  font-style: italic;
+}
+
+/* 4. Form controls inherit the site's typography */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  color: inherit;
+}
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+  cursor: pointer;
+}
+
+button {
+  border: 0;
+  background: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+:disabled {
+  cursor: not-allowed;
+}
+
+/* 5. Links and lists */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 6. Tables */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* 7. Interactive elements */
+summary {
+  cursor: pointer;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* 8. Accessible keyboard focus */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* 9. Avoid unwanted horizontal overflow */
+body {
+  overflow-x: clip;
+}
+
+/* 10. Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional CV of Cyusa Eddy Fiston, IT student, technology founder and aspiring IT professional.">
+  <meta name="author" content="Cyusa Eddy Fiston">
+  <title>Cyusa Eddy Fiston | Professional CV</title>
+
+  <style>
+    :root {
+      --ink: #26332d;
+      --muted: #68736b;
+      --green: #315c48;
+      --terracotta: #b46f52;
+      --line: #e5e5dc;
+      --paper: #fffefa;
+      --background: #efeee7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 30px 16px;
+      background: var(--background);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 10pt;
+      line-height: 1.45;
+    }
+
+    .toolbar {
+      max-width: 850px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      padding: 10px 16px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .back {
+      color: var(--green);
+      border: 1px solid #cbd5cc;
+      background: white;
+    }
+
+    .download {
+      color: white;
+      border: 0;
+      background: var(--green);
+    }
+
+    .page {
+      max-width: 850px;
+      min-height: 1100px;
+      margin: auto;
+      padding: 43px 52px;
+      background: var(--paper);
+      box-shadow: 0 12px 45px rgba(30, 45, 35, .09);
+    }
+
+    header {
+      padding-bottom: 19px;
+      border-bottom: 2px solid var(--green);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: 29pt;
+      line-height: 1.05;
+      letter-spacing: -.7px;
+    }
+
+    .headline {
+      margin-top: 8px;
+      color: var(--green);
+      font-weight: 700;
+      font-size: 10pt;
+    }
+
+    .contact {
+      text-align: right;
+      color: var(--muted);
+      font-size: 8.5pt;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; }
+
+    section { margin-top: 19px; }
+
+    h2 {
+      margin: 0 0 9px;
+      padding-bottom: 5px;
+      color: var(--green);
+      border-bottom: 1px solid var(--line);
+      font-size: 10pt;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    p { margin: 0; }
+
+    .entry { margin-bottom: 11px; }
+
+    .entry-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 10pt;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 8.5pt;
+      white-space: nowrap;
+    }
+
+    .organization {
+      margin-top: 2px;
+      color: var(--green);
+      font-size: 9pt;
+      font-weight: 600;
+    }
+
+    ul {
+      margin: 5px 0 0;
+      padding-left: 17px;
+    }
+
+    li { margin-bottom: 2px; }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 22px;
+    }
+
+    .skill-group strong { color: var(--green); }
+
+    .project {
+      padding-left: 12px;
+      border-left: 2px solid var(--terracotta);
+    }
+
+    .footer-note {
+      margin-top: 17px;
+      color: var(--muted);
+      font-size: 8pt;
+    }
+
+    @media (max-width: 650px) {
+      body { padding: 12px 8px; }
+      .page { padding: 28px 22px; min-height: auto; }
+      header { flex-direction: column; }
+      .contact { text-align: left; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .entry-heading { flex-direction: column; gap: 1px; }
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: white;
+        font-size: 9pt;
+      }
+
+      .toolbar { display: none; }
+
+      .page {
+        width: 100%;
+        max-width: none;
+        min-height: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      section { margin-top: 13px; }
+      .entry { margin-bottom: 8px; }
+      a { text-decoration: none; }
+    }
+  </style>
+  <!-- Canonical, search engine and social sharing metadata -->
+  <link rel="canonical" href="https://cyusafiston.github.io/cyusa-resume.html">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cyusa Eddy Fiston">
+  <meta property="og:url" content="https://cyusafiston.github.io/cyusa-resume.html">
+  <meta property="og:title" content="Cyusa Eddy Fiston | Professional CV">
+  <meta property="og:description" content="Professional CV of Cyusa Eddy Fiston, IT student, technology founder and aspiring IT professional.">
+  <meta property="og:image" content="https://cyusafiston.github.io/assets/social-preview.jpg">
+  <meta property="og:image:alt" content="Cyusa Eddy Fiston — IT student and founder of Kwanda Technologies, Kigali, Rwanda">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cyusa Eddy Fiston | Professional CV">
+  <meta name="twitter:description" content="Professional CV of Cyusa Eddy Fiston, IT student, technology founder and aspiring IT professional.">
+  <meta name="twitter:image" content="https://cyusafiston.github.io/assets/social-preview.jpg">
+</head>
+
+<body>
+  <nav class="toolbar" aria-label="CV actions">
+    <a class="back" href="index.html#about">Back to portfolio</a>
+    <button class="download" onclick="window.print()">Download / Print PDF</button>
+  </nav>
+
+  <main class="page">
+    <header>
+      <div>
+        <h1>Cyusa Eddy Fiston</h1>
+        <p class="headline">IT Student · Technology Founder · Aspiring IT Professional</p>
+      </div>
+
+      <div class="contact">
+        Kigali, Rwanda<br>
+        <a href="tel:+250796563408">+250 796 563 408</a><br>
+        <a href="mailto:cyusaeddyfiston@gmail.com">cyusaeddyfiston@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/cyusa-eddy-fiston-a558413b2/">LinkedIn Profile</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Profile</h2>
+      <p>
+        Information Technology student at the University of Kigali with practical
+        experience in school administration, accounting support, financial record
+        management and reporting. Founder of Kwanda Technologies, developing
+        technology solutions with a focus on practical business and education needs.
+        Interested in software development, data analytics and IT support, with a
+        hands-on approach to learning, problem-solving and continuous improvement.
+      </p>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="entry">
+        <div class="entry-heading">
+          <h3>Accountant Secretary</h3>
+          <span class="date">November 2025 – July 2026</span>
+        </div>
+        <div class="organization">Ecole Ange Gardien · Kigali, Rwanda</div>
+        <ul>
+          <li>Supported school accounting and day-to-day administrative activities.</li>
+          <li>Maintained Excel-based school fee records and tracked outstanding balances.</li>
+          <li>Organized financial information to support record keeping and follow-up.</li>
+          <li>Handled administrative information with attention to accuracy and confidentiality.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-heading">
+          <h3>Intern</h3>
+          <span class="date">August 2025 – November 2025</span>
+        </div>
+        <div class="organization">Imprimerie Sytlex · Rwanda</div>
+        <ul>
+          <li>Assisted with financial data management and reporting tasks.</li>
+          <li>Contributed to graphic design work and developed practical design skills.</li>
+          <li>Worked collaboratively and supported assigned operational tasks.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects & Entrepreneurship</h2>
+
+      <div class="entry">
+        <div class="entry-heading">
+          <h3>Founder</h3>
+          <span class="date">Kwanda Technologies</span>
+        </div>
+        <p>
+          Building a technology-focused venture with an interest in practical
+          digital solutions, software and business needs.
+        </p>
+      </div>
+
+      <div class="entry project">
+        <h3>KWANDA Schools · School Management SaaS</h3>
+        <p>
+          Developing a Django-based school management platform with multi-school
+          support and tools for school administration, academic activities and
+          financial management. The project is under active development.
+        </p>
+        <p><strong>Technologies:</strong> Python, Django, HTML, CSS, JavaScript, SQL.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-heading">
+          <h3>Bachelor of Information Technology</h3>
+          <span class="date">Expected graduation: 2029</span>
+        </div>
+        <div class="organization">University of Kigali · Kacyiru, Rwanda</div>
+      </div>
+      <div class="entry">
+        <h3>Advanced Level · Mathematics, Computer Science & Economics (MCE)</h3>
+        <p>Rwanda</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical & Professional Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <strong>Software & Web</strong><br>
+          Python, Django, HTML, CSS, JavaScript
+        </div>
+        <div class="skill-group">
+          <strong>Data & Administration</strong><br>
+          Microsoft Excel, financial records, data management, reporting
+        </div>
+        <div class="skill-group">
+          <strong>IT Foundations</strong><br>
+          IT support fundamentals, networking fundamentals, cybersecurity fundamentals
+        </div>
+        <div class="skill-group">
+          <strong>Professional</strong><br>
+          Communication, teamwork, organization, problem-solving
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p>English — Fluent &nbsp; | &nbsp; French — Intermediate &nbsp; | &nbsp; Kinyarwanda — Native</p>
+    </section>
+
+    <p class="footer-note">
+      References available upon request.
+    </p>
+  </main>
+</body>
+</html>

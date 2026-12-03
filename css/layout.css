@@ -1,0 +1,296 @@
+/* ==========================================================
+   CYUSA EDDY FISTON — PORTFOLIO
+   File: layout.css
+   Purpose: Reusable page and section architecture
+   Design system: Mansion Blueprint v1.0
+   ========================================================== */
+
+/* 1. Global page structure */
+.site-shell {
+  width: 100%;
+  min-height: 100vh;
+  overflow: clip;
+}
+
+.container {
+  width: min(
+    calc(100% - (var(--container-gutter) * 2)),
+    var(--container-width)
+  );
+  margin-inline: auto;
+}
+
+.container-narrow {
+  width: min(100% - 3rem, 860px);
+  margin-inline: auto;
+}
+
+.container-wide {
+  width: min(94vw, 1480px);
+  margin-inline: auto;
+}
+
+/* 2. Section rhythm */
+.section {
+  position: relative;
+  padding-block: clamp(5rem, 9vw, 9rem);
+}
+
+.section-compact {
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.section-spacious {
+  padding-block: clamp(7rem, 12vw, 11rem);
+}
+
+.section-header {
+  max-width: 760px;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.section-header > * + * {
+  margin-top: 1rem;
+}
+
+.section-header-centered {
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* 3. General grid systems */
+.grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.grid-auto {
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 260px), 1fr)
+  );
+}
+
+.grid-asymmetric {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+}
+
+/* 4. Flexible alignment */
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-end {
+  align-items: flex-end;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+/* 5. Reusable vertical rhythm */
+.stack > * + * {
+  margin-top: var(--stack-space, 1.5rem);
+}
+
+.stack-tight {
+  --stack-space: 0.75rem;
+}
+
+.stack-large {
+  --stack-space: 2.5rem;
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--cluster-gap, 1rem);
+}
+
+.cluster-tight {
+  --cluster-gap: 0.5rem;
+}
+
+.cluster-large {
+  --cluster-gap: 1.5rem;
+}
+
+/* 6. Editorial content arrangements */
+.split-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.split-layout-wide {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+}
+
+.content-narrow {
+  max-width: 720px;
+}
+
+.content-medium {
+  max-width: 900px;
+}
+
+.content-full {
+  width: 100%;
+}
+
+/* 7. Positioning utilities */
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.inset-0 {
+  inset: 0;
+}
+
+.centered {
+  margin-inline: auto;
+}
+
+/* 8. Responsive visibility and accessibility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (min-width: 769px) {
+  .desktop-only {
+    display: initial;
+  }
+
+  .mobile-only {
+    display: none !important;
+  }
+}
+
+/* 9. Tablet layouts */
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-asymmetric,
+  .split-layout-wide {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* 10. Mobile layouts */
+@media (max-width: 768px) {
+  .section {
+    padding-block: 5rem;
+  }
+
+  .section-compact {
+    padding-block: 3.5rem;
+  }
+
+  .section-spacious {
+    padding-block: 5.5rem;
+  }
+
+  .container-narrow {
+    width: min(100% - 2.5rem, 860px);
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .grid-asymmetric,
+  .split-layout,
+  .split-layout-wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .section-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .desktop-only {
+    display: none !important;
+  }
+
+  .mobile-only {
+    display: initial;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 2.5rem);
+  }
+
+  .container-wide {
+    width: calc(100% - 2rem);
+  }
+
+  .grid {
+    gap: var(--space-5);
+  }
+
+  .section {
+    padding-block: 4rem;
+  }
+
+  .cluster {
+    gap: 0.75rem;
+  }
+}

@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>KWANDA Schools | Case Study — Cyusa Eddy Fiston</title>
+
+  <meta
+    name="description"
+    content="A case study of KWANDA Schools, a Django-based school management platform being developed by Kwanda Technologies."
+  >
+
+  <meta name="theme-color" content="#F5F4EF">
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="../../../assets/kwanda-technologies-mansion.svg"
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Shared portfolio design foundation -->
+  <link rel="stylesheet" href="../../../css/tokens.css">
+  <link rel="stylesheet" href="../../../css/reset.css">
+  <link rel="stylesheet" href="../../../css/typography.css">
+  <link rel="stylesheet" href="../../../css/layout.css">
+  <link rel="stylesheet" href="../../../css/components.css">
+  <link rel="stylesheet" href="../../../css/navigation.css">
+  <link rel="stylesheet" href="../../../css/footer.css">
+
+  <!-- Dedicated case study styling -->
+  <link rel="stylesheet" href="../../../css/kwanda-case-study.css">
+
+  <script src="../../../js/kwanda-case-study.js" defer></script>
+  <!-- Canonical, search engine and social sharing metadata -->
+  <link rel="canonical" href="https://cyusafiston.github.io/pages/projects/kwanda-schools/">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cyusa Eddy Fiston">
+  <meta property="og:url" content="https://cyusafiston.github.io/pages/projects/kwanda-schools/">
+  <meta property="og:title" content="KWANDA Schools | Case Study — Cyusa Eddy Fiston">
+  <meta property="og:description" content="A case study of KWANDA Schools, a Django-based school management platform being developed by Kwanda Technologies.">
+  <meta property="og:image" content="https://cyusafiston.github.io/assets/social-preview.jpg">
+  <meta property="og:image:alt" content="Cyusa Eddy Fiston — IT student and founder of Kwanda Technologies, Kigali, Rwanda">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KWANDA Schools | Case Study — Cyusa Eddy Fiston">
+  <meta name="twitter:description" content="A case study of KWANDA Schools, a Django-based school management platform being developed by Kwanda Technologies.">
+  <meta name="twitter:image" content="https://cyusafiston.github.io/assets/social-preview.jpg">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content" data-i18n="skip">
+    Skip to main content
+  </a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="site-header__inner container">
+
+      <a class="site-brand" href="../../../index.html" aria-label="Cyusa Eddy Fiston home">
+        <img
+          class="site-brand__mark"
+          src="../../../assets/kwanda-technologies-mansion.svg"
+          alt=""
+          width="42"
+          height="42"
+        >
+
+        <span class="site-brand__text">
+          <span class="site-brand__name">KWANDA TECHNOLOGIES</span>
+          <span class="site-brand__descriptor">BUILDING PRACTICAL SOLUTIONS</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="site-nav__link" href="../../../index.html" data-i18n="nav.home">
+          Portfolio
+        </a>
+
+        <a class="site-nav__link" href="../../../index.html#projects" data-i18n="nav.projects">
+          Projects
+        </a>
+
+        <div class="language-switcher" role="group" aria-label="Choose language">
+          <button class="language-switcher__button" type="button"
+                  data-lang="en" aria-pressed="true">EN</button>
+          <span class="language-switcher__separator" aria-hidden="true">|</span>
+          <button class="language-switcher__button" type="button"
+                  data-lang="rw" aria-pressed="false">RW</button>
+          <span class="language-switcher__separator" aria-hidden="true">|</span>
+          <button class="language-switcher__button" type="button"
+                  data-lang="fr" aria-pressed="false">FR</button>
+        </div>
+
+        <a class="site-nav__action" href="../../../index.html#contact" data-i18n="nav.contact">
+          Let's Connect
+        </a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- CASE STUDY HERO -->
+    <section class="kwanda-hero">
+      <div class="container kwanda-hero__inner">
+
+        <div class="kwanda-hero__content">
+
+          <p class="kwanda-eyebrow" data-i18n="hero.eyebrow">
+            A KWANDA TECHNOLOGIES PROJECT
+          </p>
+
+          <p class="kwanda-hero__index" data-i18n="hero.index">
+            CASE STUDY / 001
+          </p>
+
+          <h1 class="kwanda-hero__title">
+            KWANDA<br>
+            <span data-i18n="hero.title">Schools.</span>
+          </h1>
+
+          <p class="kwanda-hero__intro" data-i18n="hero.intro">
+            A school management platform in development, designed to bring
+            academic and administrative operations into one organised digital space.
+          </p>
+
+          <div class="kwanda-hero__tags">
+            <span class="tag tag-primary">Python</span>
+            <span class="tag">Django</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">JavaScript</span>
+          </div>
+
+          <a class="kwanda-text-link" href="#overview" data-i18n="hero.cta">
+            Explore the project
+          </a>
+
+        </div>
+
+        <div class="kwanda-hero__visual" aria-label="KWANDA Schools project identity">
+          <div class="kwanda-hero__visual-mark">
+            <img
+              src="../../../assets/kwanda-technologies-mansion.svg"
+              alt="Kwanda Technologies architectural mark"
+            >
+          </div>
+          <p data-i18n="hero.visual.caption">
+            Technology with a purpose.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECT SNAPSHOT -->
+    <section class="kwanda-snapshot" aria-label="Project information">
+      <div class="container kwanda-snapshot__grid">
+
+        <div>
+          <span class="kwanda-label" data-i18n="snapshot.type.label">PROJECT TYPE</span>
+          <p data-i18n="snapshot.type.value">School Management SaaS</p>
+        </div>
+
+        <div>
+          <span class="kwanda-label" data-i18n="snapshot.status.label">STATUS</span>
+          <p data-i18n="snapshot.status.value">Under active development</p>
+        </div>
+
+        <div>
+          <span class="kwanda-label" data-i18n="snapshot.role.label">ROLE</span>
+          <p data-i18n="snapshot.role.value">Founder & Developer</p>
+        </div>
+
+        <div>
+          <span class="kwanda-label" data-i18n="snapshot.focus.label">CORE FOCUS</span>
+          <p data-i18n="snapshot.focus.value">Academic & administrative workflows</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="kwanda-section" id="overview">
+      <div class="container kwanda-section__grid">
+
+        <div class="kwanda-section__heading">
+          <p class="kwanda-eyebrow" data-i18n="overview.eyebrow">01 / THE PROJECT</p>
+          <h2 data-i18n="overview.title">A more organised way to manage school operations.</h2>
+        </div>
+
+        <div class="kwanda-section__body">
+          <p data-i18n="overview.paragraph1">
+            KWANDA Schools is a multi-tenant school management SaaS being
+            developed under Kwanda Technologies. Its goal is to help schools
+            organise important academic and administrative activities through
+            a central digital platform.
+          </p>
+
+          <p data-i18n="overview.paragraph2">
+            Rather than treating every school as part of one shared workspace,
+            the platform is designed around separate school environments,
+            with controlled access for each institution and its authorised users.
+          </p>
+
+          <p data-i18n="overview.paragraph3">
+            The project is being developed incrementally, with attention to
+            practical workflows, data separation and reliable financial records.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROBLEM AND APPROACH -->
+    <section class="kwanda-section kwanda-section--soft">
+      <div class="container">
+
+        <div class="kwanda-section__intro">
+          <p class="kwanda-eyebrow" data-i18n="problem.eyebrow">02 / THE CHALLENGE</p>
+          <h2 data-i18n="problem.title">Bringing everyday school administration together.</h2>
+          <p data-i18n="problem.intro">
+            School operations involve connected responsibilities.
+            Information becomes harder to coordinate when important records
+            and processes are spread across disconnected workflows.
+          </p>
+        </div>
+
+        <div class="kwanda-card-grid">
+
+          <article class="kwanda-card">
+            <span class="kwanda-card__number">01</span>
+            <h3 data-i18n="problem.card1.title">Fragmented records</h3>
+            <p data-i18n="problem.card1.text">
+              Student, staff and academic information needs a consistent,
+              organised place to be managed.
+            </p>
+          </article>
+
+          <article class="kwanda-card">
+            <span class="kwanda-card__number">02</span>
+            <h3 data-i18n="problem.card2.title">Connected responsibilities</h3>
+            <p data-i18n="problem.card2.text">
+              Administrators, teachers, accountants and students need
+              access to the information relevant to their roles.
+            </p>
+          </article>
+
+          <article class="kwanda-card">
+            <span class="kwanda-card__number">03</span>
+            <h3 data-i18n="problem.card3.title">Reliable financial records</h3>
+            <p data-i18n="problem.card3.text">
+              Fee records, balances and financial activity require careful
+              handling and clear accountability.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PLATFORM STRUCTURE -->
+    <section class="kwanda-section">
+      <div class="container">
+
+        <div class="kwanda-section__intro">
+          <p class="kwanda-eyebrow" data-i18n="architecture.eyebrow">03 / PLATFORM STRUCTURE</p>
+          <h2 data-i18n="architecture.title">One platform. Separate school environments.</h2>
+          <p data-i18n="architecture.intro">
+            The multi-tenant architecture is designed to support multiple
+            schools while keeping each institution's workspace and records
+            logically separated.
+          </p>
+        </div>
+
+        <div class="kwanda-architecture">
+
+          <div class="kwanda-architecture__platform">
+            <span class="kwanda-label" data-i18n="architecture.platform.label">
+              PLATFORM LEVEL
+            </span>
+            <h3 data-i18n="architecture.platform.title">Platform Operator</h3>
+            <p data-i18n="architecture.platform.text">
+              Reviews school registrations and controls school approval
+              and account status.
+            </p>
+          </div>
+
+          <div class="kwanda-architecture__connector" aria-hidden="true"></div>
+
+          <div class="kwanda-architecture__schools">
+
+            <article class="kwanda-school-unit">
+              <span class="kwanda-label" data-i18n="architecture.school.label">SCHOOL ENVIRONMENT</span>
+              <h3 data-i18n="architecture.school.title">School A</h3>
+              <p data-i18n="architecture.school.text">
+                Its own authorised users, academic records and administrative workflows.
+              </p>
+            </article>
+
+            <article class="kwanda-school-unit">
+              <span class="kwanda-label" data-i18n="architecture.school.label">SCHOOL ENVIRONMENT</span>
+              <h3 data-i18n="architecture.school2.title">School B</h3>
+              <p data-i18n="architecture.school2.text">
+                A separate school workspace with its own membership and records.
+              </p>
+            </article>
+
+          </div>
+
+          <p class="kwanda-architecture__note" data-i18n="architecture.note">
+            Conceptual illustration of the multi-tenant structure, not a live system diagram.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- USER PORTALS -->
+    <section class="kwanda-section kwanda-section--dark">
+      <div class="container">
+
+        <div class="kwanda-section__intro">
+          <p class="kwanda-eyebrow" data-i18n="portals.eyebrow">04 / USER EXPERIENCES</p>
+          <h2 data-i18n="portals.title">Purposeful access for different responsibilities.</h2>
+          <p data-i18n="portals.intro">
+            The platform includes role-based portals so users can work
+            within the responsibilities assigned to them.
+          </p>
+        </div>
+
+        <div class="kwanda-portal-grid">
+
+          <article class="kwanda-portal">
+            <span>01</span>
+            <h3 data-i18n="portals.operator.title">Platform Operator</h3>
+            <p data-i18n="portals.operator.text">
+              Oversees school registration, approval and platform-level status.
+            </p>
+          </article>
+
+          <article class="kwanda-portal">
+            <span>02</span>
+            <h3 data-i18n="portals.admin.title">School Administrator</h3>
+            <p data-i18n="portals.admin.text">
+              Manages school information, memberships and academic organisation.
+            </p>
+          </article>
+
+          <article class="kwanda-portal">
+            <span>03</span>
+            <h3 data-i18n="portals.accountant.title">Accountant</h3>
+            <p data-i18n="portals.accountant.text">
+              Works with fee records, balances and school financial workflows.
+            </p>
+          </article>
+
+          <article class="kwanda-portal">
+            <span>04</span>
+            <h3 data-i18n="portals.teacher.title">Teacher</h3>
+            <p data-i18n="portals.teacher.text">
+              Accesses teaching-related classes, grades, attendance and homework.
+            </p>
+          </article>
+
+          <article class="kwanda-portal">
+            <span>05</span>
+            <h3 data-i18n="portals.student.title">Student</h3>
+            <p data-i18n="portals.student.text">
+              Accesses the student-facing school experience and relevant information.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FUNCTIONAL AREAS -->
+    <section class="kwanda-section">
+      <div class="container">
+
+        <div class="kwanda-section__intro">
+          <p class="kwanda-eyebrow" data-i18n="features.eyebrow">05 / FUNCTIONAL AREAS</p>
+          <h2 data-i18n="features.title">Supporting the school day, from records to results.</h2>
+          <p data-i18n="features.intro">
+            The system brings together several connected areas of school
+            administration and academic management.
+          </p>
+        </div>
+
+        <div class="kwanda-feature-list">
+
+          <article class="kwanda-feature">
+            <span class="kwanda-feature__index">01</span>
+            <div>
+              <h3 data-i18n="features.students.title">Student & staff records</h3>
+              <p data-i18n="features.students.text">
+                Organised student and staff information, school membership
+                and registration workflows.
+              </p>
+            </div>
+          </article>
+
+          <article class="kwanda-feature">
+            <span class="kwanda-feature__index">02</span>
+            <div>
+              <h3 data-i18n="features.academic.title">Academic organisation</h3>
+              <p data-i18n="features.academic.text">
+                Academic years, terms, classes, streams and student progression.
+              </p>
+            </div>
+          </article>
+
+          <article class="kwanda-feature">
+            <span class="kwanda-feature__index">03</span>
+            <div>
+              <h3 data-i18n="features.assessment.title">Assessment & attendance</h3>
+              <p data-i18n="features.assessment.text">
+                Grade recording, continuous assessment, examinations and attendance.
+              </p>
+            </div>
+          </article>
+
+          <article class="kwanda-feature">
+            <span class="kwanda-feature__index">04</span>
+            <div>
+              <h3 data-i18n="features.finance.title">School finance</h3>
+              <p data-i18n="features.finance.text">
+                Fee records, outstanding balances and financial workflows
+                designed with integrity in mind.
+              </p>
+            </div>
+          </article>
+
+          <article class="kwanda-feature">
+            <span class="kwanda-feature__index">05</span>
+            <div>
+              <h3 data-i18n="features.communication.title">School communication</h3>
+              <p data-i18n="features.communication.text">
+                Notices and homework workflows that support communication
+                between school users.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section class="kwanda-section kwanda-section--soft">
+      <div class="container kwanda-section__grid">
+
+        <div class="kwanda-section__heading">
+          <p class="kwanda-eyebrow" data-i18n="technology.eyebrow">06 / TECHNOLOGY</p>
+          <h2 data-i18n="technology.title">Built with a practical web technology stack.</h2>
+        </div>
+
+        <div class="kwanda-section__body">
+          <p data-i18n="technology.intro">
+            KWANDA Schools is built with Python and Django, supported by
+            web technologies and a relational database.
+          </p>
+
+          <div class="kwanda-tech-list">
+            <div><strong>Python</strong><span data-i18n="technology.python">Application programming</span></div>
+            <div><strong>Django</strong><span data-i18n="technology.django">Web framework and application structure</span></div>
+            <div><strong>PostgreSQL</strong><span data-i18n="technology.postgres">Relational database</span></div>
+            <div><strong>HTML / CSS</strong><span data-i18n="technology.html">Interface structure and presentation</span></div>
+            <div><strong>JavaScript</strong><span data-i18n="technology.js">Interactive browser behaviour</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECURITY AND QUALITY -->
+    <section class="kwanda-section">
+      <div class="container kwanda-section__grid">
+
+        <div class="kwanda-section__heading">
+          <p class="kwanda-eyebrow" data-i18n="quality.eyebrow">07 / ENGINEERING PRIORITIES</p>
+          <h2 data-i18n="quality.title">Trust is part of the architecture.</h2>
+        </div>
+
+        <div class="kwanda-section__body">
+          <p data-i18n="quality.intro">
+            A school platform handles information and workflows that matter.
+            Development therefore gives attention to boundaries, permissions
+            and the reliability of records.
+          </p>
+
+          <ul class="kwanda-principles">
+            <li data-i18n="quality.item1">Tenant isolation between school environments.</li>
+            <li data-i18n="quality.item2">Role-based access and school membership controls.</li>
+            <li data-i18n="quality.item3">Careful handling of financial records and balances.</li>
+            <li data-i18n="quality.item4">Testing of important workflows and security boundaries.</li>
+            <li data-i18n="quality.item5">Preservation of school records and historical information.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DEVELOPMENT JOURNEY -->
+    <section class="kwanda-section kwanda-section--soft">
+      <div class="container">
+
+        <div class="kwanda-section__intro">
+          <p class="kwanda-eyebrow" data-i18n="journey.eyebrow">08 / DEVELOPMENT JOURNEY</p>
+          <h2 data-i18n="journey.title">Built incrementally. Improved through testing.</h2>
+          <p data-i18n="journey.intro">
+            The project continues to evolve through implementation,
+            verification and focused improvements.
+          </p>
+        </div>
+
+        <div class="kwanda-journey">
+
+          <article>
+            <span class="kwanda-journey__marker">01</span>
+            <div>
+              <h3 data-i18n="journey.step1.title">Foundation</h3>
+              <p data-i18n="journey.step1.text">
+                Establishing the Django application, school structure,
+                membership model and role-based access.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span class="kwanda-journey__marker">02</span>
+            <div>
+              <h3 data-i18n="journey.step2.title">Core workflows</h3>
+              <p data-i18n="journey.step2.text">
+                Developing school administration, academic management,
+                finance and user-facing portal workflows.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span class="kwanda-journey__marker">03</span>
+            <div>
+              <h3 data-i18n="journey.step3.title">Verification & refinement</h3>
+              <p data-i18n="journey.step3.text">
+                Testing key behaviour, strengthening data boundaries
+                and improving the user experience.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CURRENT STATUS -->
+    <section class="kwanda-section">
+      <div class="container kwanda-status">
+
+        <div>
+          <p class="kwanda-eyebrow" data-i18n="status.eyebrow">09 / WHERE IT STANDS</p>
+          <h2 data-i18n="status.title">A product in progress, with more to build.</h2>
+        </div>
+
+        <div>
+          <p data-i18n="status.text">
+            KWANDA Schools is under active development. The platform has
+            working school and user workflows, while further refinement,
+            testing and product development remain ongoing.
+          </p>
+
+          <p class="kwanda-status__note" data-i18n="status.note">
+            This case study describes the development project; it is not
+            a claim that the product is fully launched or commercially deployed.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="kwanda-founder">
+      <div class="container kwanda-founder__inner">
+
+        <p class="kwanda-eyebrow" data-i18n="founder.eyebrow">THE PERSON BEHIND THE PROJECT</p>
+
+        <h2 data-i18n="founder.title">
+          Learning by building things that matter.
+        </h2>
+
+        <p data-i18n="founder.text">
+          I'm Cyusa Eddy Fiston, an Information Technology student and
+          founder of Kwanda Technologies. KWANDA Schools is part of my
+          journey of learning software development through solving practical problems.
+        </p>
+
+        <a class="button button--primary" href="../../../index.html#about" data-i18n="founder.cta">
+          More about me
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+
+      <div class="site-footer__closing">
+        <p class="site-footer__eyebrow" data-i18n="footer.eyebrow">
+          KWANDA TECHNOLOGIES
+        </p>
+
+        <h2 class="site-footer__headline">
+          <span data-i18n="footer.line1">Building with purpose.</span><br>
+          <span data-i18n="footer.line2">Growing through practice.</span>
+        </h2>
+
+        <a class="site-footer__cta" href="../../../index.html" data-i18n="footer.back">
+          Back to portfolio
+        </a>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span id="current-year">2026</span> Kwanda Technologies.</p>
+        <p data-i18n="footer.signature">Designed with intention. Built with curiosity.</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,215 @@
+/* ==========================================================
+   CYUSA EDDY FISTON — PORTFOLIO
+   File: typography.css
+   Purpose: Editorial typography system
+   Design system: Mansion Blueprint v1.0
+   ========================================================== */
+
+/* 1. Font families */
+html,
+body {
+  font-family: "Manrope", sans-serif;
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-display {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+/* 2. Heading hierarchy */
+h1 {
+  font-size: clamp(3.5rem, 7.2vw, 6rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+
+h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.08;
+}
+
+h3 {
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  line-height: 1.15;
+}
+
+h4 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+h5 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+
+h6 {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* 3. Body copy */
+p {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.lead {
+  max-width: 680px;
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  line-height: 1.75;
+}
+
+.text-small {
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.text-tiny {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+/* 4. Editorial display utilities */
+.display-hero {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(4rem, 8vw, 6rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+
+.display-page {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(3.5rem, 6vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+}
+
+.display-section {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(2.5rem, 4.5vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+/* 5. Section and editorial labels */
+.eyebrow,
+.section-label {
+  font-family: "Manrope", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* 6. Interface and navigation typography */
+.nav-link,
+.button,
+button,
+input,
+select,
+textarea {
+  font-family: "Manrope", sans-serif;
+}
+
+.button,
+button {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.nav-link {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.caption {
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+/* 7. Reading comfort */
+.prose {
+  max-width: 70ch;
+}
+
+.prose p + p {
+  margin-top: 1.25em;
+}
+
+strong,
+b {
+  font-weight: 800;
+}
+
+/* 8. Text wrapping and selection */
+h1,
+h2,
+h3,
+h4,
+.display-hero,
+.display-page,
+.display-section {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: #E3ECE8;
+  color: #17221F;
+}
+
+/* 9. Responsive typography */
+@media (max-width: 768px) {
+  h1 {
+    font-size: clamp(3rem, 12vw, 4.5rem);
+  }
+
+  h2 {
+    font-size: clamp(2.25rem, 9vw, 3.25rem);
+  }
+
+  .display-hero {
+    font-size: clamp(3.25rem, 13vw, 4.75rem);
+  }
+
+  .display-page {
+    font-size: clamp(2.75rem, 10vw, 3.75rem);
+  }
+
+  .display-section {
+    font-size: clamp(2.25rem, 8vw, 3rem);
+  }
+
+  p {
+    line-height: 1.75;
+  }
+}
+
+@media (max-width: 420px) {
+  .display-hero {
+    font-size: clamp(2.8rem, 13vw, 3.5rem);
+  }
+
+  .display-page {
+    font-size: 2.65rem;
+  }
+}
