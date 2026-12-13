@@ -1,10 +1,10 @@
 "use strict";
 
 /**
- * CYUSA EDDY FISTON — PORTFOLIO
+ * CYUSA EDDY FISTON - PORTFOLIO
  * Contact Form Handler
  *
- * Provider: FormSubmit
+ * Provider: Web3Forms
  * Supports: EN / RW / FR status messages
  */
 
@@ -25,18 +25,32 @@
       `[data-contact-status="${type}"]`
     );
 
-    return template ? template.textContent.trim() : "";
+    // Preserve trailing spaces between the translated text and email link.
+    return template ? template.textContent : "";
   };
 
   const showStatus = (type) => {
-    statusOutput.textContent = getStatusMessage(type);
+    statusOutput.replaceChildren();
+
+    if (type === "error") {
+      statusOutput.appendChild(
+        document.createTextNode(getStatusMessage("error-prefix"))
+      );
+
+      const emailLink = document.createElement("a");
+      emailLink.href = "mailto:cyusaeddyfiston@gmail.com";
+      emailLink.textContent = getStatusMessage("error-link");
+
+      statusOutput.appendChild(emailLink);
+    } else {
+      statusOutput.textContent = getStatusMessage(type);
+    }
+
     status.dataset.state = type;
   };
 
-  const endpoint = form.action.replace(
-    "https://formsubmit.co/",
-    "https://formsubmit.co/ajax/"
-  );
+  const endpoint = "https://api.web3forms.com/submit";
+  const accessKey = "26fd9fa4-5c84-4dd0-8c2f-85486e376701";
 
   let isSubmitting = false;
 
@@ -44,7 +58,6 @@
     event.preventDefault();
 
     if (isSubmitting || !form.reportValidity()) return;
-
     if (!submitButton) return;
 
     isSubmitting = true;
@@ -55,6 +68,8 @@
       const formData = new FormData(form);
       const payload = Object.fromEntries(formData.entries());
 
+      payload.access_key = accessKey;
+
       const response = await fetch(endpoint, {
         method: "POST",
         headers: {
@@ -64,17 +79,37 @@
         body: JSON.stringify(payload)
       });
 
-      const data = await response.json();
+      const responseText = await response.text();
 
-      if (!response.ok || String(data.success) !== "true") {
+      let data;
+      try {
+        data = JSON.parse(responseText);
+      } catch {
+        data = {};
+      }
+
+      // Log response metadata only, never submitted form contents.
+      console.info("[Contact form] Web3Forms response", {
+        status: response.status,
+        ok: response.ok,
+        success: data.success === true,
+        message: data.message || ""
+      });
+
+      if (!response.ok || data.success !== true) {
         throw new Error(
-          data.message || "Form submission was unsuccessful."
+          data.message || `Web3Forms returned HTTP ${response.status}`
         );
       }
 
       form.reset();
       showStatus("success");
     } catch (error) {
+      console.error("[Contact form] Submission failed", {
+        name: error.name,
+        message: error.message
+      });
+
       showStatus("error");
     } finally {
       isSubmitting = false;

@@ -561,12 +561,11 @@
           <form
             id="contact-form"
             class="home-contact__form"
-            action="https://formsubmit.co/cyusaeddyfiston@gmail.com"
+            action="https://api.web3forms.com/submit"
             method="POST"
           >
-            <input type="hidden" name="_subject" value="New portfolio contact message">
-            <input type="hidden" name="_template" value="table">
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <input type="hidden" name="subject" value="New portfolio contact message">
+            <input type="checkbox" name="botcheck" class="hidden" style="display:none">
 
             <div class="form-group">
               <label class="form-label" for="contact-name" data-i18n="contact.form.name">Your name</label>
@@ -635,7 +634,8 @@
             >
               <span hidden data-contact-status="sending" data-i18n="contact.status.sending"></span>
               <span hidden data-contact-status="success" data-i18n="contact.status.success"></span>
-              <span hidden data-contact-status="error" data-i18n="contact.status.error"></span>
+              <span hidden data-contact-status="error-prefix" data-i18n="contact.status.error.prefix">Sorry, your message could not be sent. Please try again or </span>
+              <a hidden data-contact-status="error-link" data-i18n="contact.status.error.link" href="mailto:cyusaeddyfiston@gmail.com"></a>
             </p>
           </form>
         </div>
