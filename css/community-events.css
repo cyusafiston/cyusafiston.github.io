@@ -1,5 +1,5 @@
 /* ==========================================================
-   COMMUNITY & EVENTS — Section 05
+   COMMUNITY & EVENTS â€” Section 05
    Warm Architectural Editorial design
    Scope: Community section components only
    ========================================================== */
@@ -215,7 +215,7 @@
   transform: translateY(-1px);
 }
 
-/* Leadership & Recognition — visual-only second card */
+/* Leadership & Recognition â€” visual-only second card */
 
 .community-event-card--feature .community-event-card__media {
   aspect-ratio: 4 / 3;
@@ -502,7 +502,7 @@
   }
 }
 
-/* COMMUNITY CARD ALIGNMENT FIX — 2026-12-03 */
+/* COMMUNITY CARD ALIGNMENT FIX â€” 2026-12-03 */
 
 /* Matching two-column editorial cards */
 .community-events__grid {
@@ -758,8 +758,8 @@
 @media (min-width: 761px) {
   .community-event-dialog {
     box-sizing: border-box;
-    width: min(1240px, 95vw);
-    height: min(760px, 90vh);
+    width: min(1320px, 94vw);
+    height: min(840px, 90vh);
     max-width: none;
     max-height: 90vh;
     overflow: hidden;
@@ -768,7 +768,7 @@
   .community-event-dialog__inner {
     height: 100%;
     min-height: 0;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
     grid-template-rows: minmax(0, 1fr);
   }
 
@@ -788,17 +788,137 @@
 
   .community-event-dialog__content {
     min-height: 0;
-    padding: clamp(36px, 3.2vw, 44px);
-    gap: 1.2rem;
+    padding: clamp(40px, 3.5vw, 48px);
+    gap: 1.4rem;
     overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
   }
 
+  .community-event-dialog__eyebrow,
+  .community-event-dialog__section-eyebrow {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
   .community-event-dialog__title {
-    font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+    font-size: clamp(2rem, 2.8vw, 2.6rem);
     line-height: 1.15;
+  }
+
+  .community-event-dialog__text {
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+
+  .community-event-dialog__details dt {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  .community-event-dialog__details dd {
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+
+  .community-event-dialog__highlights {
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+
+  .community-event-dialog__highlights li {
+    line-height: 1.75;
   }
 }
 
 /* END AFSF COMMANDING DESKTOP MODAL AND SLIDE COUNTER */
+
+
+/* Keep dynamically-created leadership and event dialogs hidden until opened. */
+dialog.community-event-dialog:not([open]) {
+  display: none !important;
+}
+
+/* FINAL WIDE COMMUNITY MODAL OVERRIDE - 2026-12-16 */
+@media (min-width: 761px) {
+  dialog.community-event-dialog {
+    box-sizing: border-box !important;
+    width: min(1360px, 94vw) !important;
+    max-width: 94vw !important;
+    height: min(860px, 90vh) !important;
+    max-height: 90vh !important;
+    margin: auto !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+
+  dialog.community-event-dialog .community-event-dialog__inner {
+    display: grid !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr) !important;
+    grid-template-rows: minmax(0, 1fr) !important;
+  }
+
+  dialog.community-event-dialog .community-event-dialog__gallery {
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+    background: #17221F !important;
+  }
+
+  dialog.community-event-dialog .community-event-dialog__gallery img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    background: #17221F !important;
+  }
+
+  dialog.community-event-dialog .community-event-dialog__gallery video {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    background: #17221F !important;
+  }
+
+  dialog.community-event-dialog .community-event-dialog__content {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    padding: clamp(40px, 3.5vw, 48px) !important;
+    gap: 1.4rem !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
+
+  dialog.community-event-dialog .community-event-dialog__text,
+  dialog.community-event-dialog .community-event-dialog__details dd,
+  dialog.community-event-dialog .community-event-dialog__highlights {
+    font-size: 1.05rem !important;
+    line-height: 1.75 !important;
+  }
+
+  dialog.community-event-dialog .community-event-dialog__details dt,
+  dialog.community-event-dialog .community-event-dialog__eyebrow,
+  dialog.community-event-dialog .community-event-dialog__section-eyebrow {
+    font-size: 0.85rem !important;
+    line-height: 1.5 !important;
+  }
+
+  dialog.community-event-dialog .community-event-dialog__highlights li {
+    line-height: 1.75 !important;
+  }
+}
+/* END FINAL WIDE COMMUNITY MODAL OVERRIDE */

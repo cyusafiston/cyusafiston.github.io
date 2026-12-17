@@ -1,3 +1,4 @@
+
 /* =====================================================
    KWANDA SCHOOLS — CASE STUDY
    Warm Architectural Editorial
@@ -88,21 +89,23 @@
 }
 
 .kwanda-hero__visual-mark {
-  display: grid;
-  width: min(75%, 290px);
-  aspect-ratio: 1;
-  place-items: center;
-  padding: 2rem;
-  background: var(--color-surface);
+  display: flex;
+  width: min(100%, 380px);
+  min-height: 180px;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: #FFFFFF;
   border: 1px solid var(--color-border);
-  border-radius: 50%;
+  border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
 }
 
 .kwanda-hero__visual-mark img {
   display: block;
   width: 100%;
-  height: 100%;
+  max-width: 340px;
+  height: auto;
   object-fit: contain;
 }
 
@@ -439,6 +442,181 @@
   font-size: var(--text-small);
 }
 
+/* =====================================================
+   SYSTEM EVIDENCE GALLERY
+   ===================================================== */
+
+/* =====================================================
+   SYSTEM EVIDENCE GALLERY
+   ===================================================== */
+
+.kwanda-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.kwanda-gallery__item {
+  min-width: 0;
+  margin: 0;
+}
+
+.kwanda-gallery__trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  padding: 0;
+  background: var(--color-surface-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.kwanda-gallery__trigger img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 350ms ease;
+}
+
+.kwanda-gallery__trigger:hover img {
+  transform: scale(1.035);
+}
+
+.kwanda-gallery__trigger:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.kwanda-gallery__zoom {
+  position: absolute;
+  right: 0.85rem;
+  bottom: 0.85rem;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  background: rgba(23, 34, 31, 0.85);
+  border-radius: 50%;
+  color: #FFFFFF;
+  font-size: 1.1rem;
+}
+
+.kwanda-gallery__item figcaption {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  margin-top: 0.85rem;
+  color: var(--color-dark);
+  font-size: var(--text-small);
+  font-weight: 800;
+  line-height: var(--leading-relaxed);
+}
+
+.kwanda-gallery__number {
+  color: var(--color-primary);
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+}
+
+.kwanda-gallery__note {
+  margin-top: 1.5rem;
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+  line-height: var(--leading-relaxed);
+}
+
+/* =====================================================
+   SCREENSHOT LIGHTBOX
+   ===================================================== */
+
+.kwanda-lightbox {
+  width: min(1100px, calc(100% - 2rem));
+  max-width: none;
+  max-height: 92vh;
+  overflow: auto;
+  margin: auto;
+  padding: 1.25rem;
+  background: var(--color-dark);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-card);
+  color: var(--color-text-inverse);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.kwanda-lightbox::backdrop {
+  background: rgba(12, 18, 16, 0.86);
+  backdrop-filter: blur(5px);
+}
+
+.kwanda-lightbox__inner {
+  display: grid;
+  gap: 1rem;
+}
+
+.kwanda-lightbox__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.kwanda-lightbox__header h2 {
+  color: var(--color-text-inverse);
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+
+.kwanda-lightbox__close {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  color: var(--color-text-inverse);
+  cursor: pointer;
+  font-size: 1.6rem;
+  line-height: 1;
+  transition: background 200ms ease;
+}
+
+.kwanda-lightbox__close:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.kwanda-lightbox__close:focus-visible {
+  outline: 3px solid #A8C7B8;
+  outline-offset: 3px;
+}
+
+.kwanda-lightbox__image {
+  display: block;
+  width: 100%;
+  max-height: calc(92vh - 100px);
+  object-fit: contain;
+  object-position: center;
+  border-radius: 4px;
+}
+
+.kwanda-lightbox__description {
+  color: var(--color-text-inverse);
+  font-size: var(--text-small);
+  line-height: var(--leading-relaxed);
+}
+
+
+/* =====================================================
+   FOUNDER & ENGINEERING CONTRIBUTION
+   ===================================================== */
+
 .kwanda-founder {
   padding-block: var(--section-space-desktop);
   background: var(--color-primary-soft);
@@ -446,12 +624,13 @@
 }
 
 .kwanda-founder__inner {
-  max-width: 820px;
+  max-width: 900px;
   margin-inline: auto;
 }
 
 .kwanda-founder h2 {
-  margin-block: 1rem;
+  max-width: 760px;
+  margin: 1rem auto;
   font-family: var(--font-display);
   font-size: var(--text-section-title);
   font-weight: 400;
@@ -459,15 +638,47 @@
 }
 
 .kwanda-founder__inner > p:not(.kwanda-eyebrow) {
-  max-width: 680px;
+  max-width: 720px;
   margin: 0 auto 2rem;
   color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+.kwanda-founder__details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-block: 2.5rem;
+  text-align: left;
+}
+
+.kwanda-founder__block {
+  padding: clamp(1.5rem, 3vw, 2rem);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.kwanda-founder__block-title {
+  margin-bottom: 0.75rem;
+  color: var(--color-dark);
+  font-size: var(--text-heading);
+  letter-spacing: var(--tracking-heading);
+}
+
+.kwanda-founder__block p {
+  color: var(--color-text-secondary);
+  font-size: var(--text-small);
   line-height: var(--leading-relaxed);
 }
 
 .kwanda-founder .button {
   text-decoration: none;
 }
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
 
 .site-footer__closing {
   padding-block: 4rem;
@@ -479,6 +690,10 @@
   justify-content: space-between;
   gap: 1rem;
 }
+
+/* =====================================================
+   RESPONSIVE LAYOUT
+   ===================================================== */
 
 @media (max-width: 900px) {
   .kwanda-hero__inner {
@@ -502,6 +717,11 @@
 
   .kwanda-portal-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kwanda-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
   }
 }
 
@@ -531,7 +751,9 @@
   .kwanda-architecture__schools,
   .kwanda-portal-grid,
   .kwanda-journey,
-  .kwanda-status {
+  .kwanda-status,
+  .kwanda-gallery,
+  .kwanda-founder__details {
     grid-template-columns: 1fr;
   }
 
@@ -544,8 +766,26 @@
     flex-direction: column;
   }
 
+  .kwanda-gallery__trigger img {
+    aspect-ratio: 16 / 10;
+  }
+
   .kwanda-founder {
     padding-block: var(--section-space-mobile);
+  }
+
+  .kwanda-founder__details {
+    margin-block: 2rem;
+  }
+
+  .kwanda-lightbox {
+    width: calc(100% - 1rem);
+    max-height: 94vh;
+    padding: 0.75rem;
+  }
+
+  .kwanda-lightbox__image {
+    max-height: calc(94vh - 90px);
   }
 
   .site-footer__bottom {
@@ -553,10 +793,17 @@
   }
 }
 
+/* =====================================================
+   ACCESSIBILITY & REDUCED MOTION
+   ===================================================== */
+
 @media (prefers-reduced-motion: reduce) {
   .kwanda-hero *,
-  .kwanda-section *,
-  .kwanda-founder * {
+    .kwanda-section *,
+  .kwanda-founder *,
+  .kwanda-evidence *,
+  .kwanda-gallery *,
+  .kwanda-lightbox * {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;

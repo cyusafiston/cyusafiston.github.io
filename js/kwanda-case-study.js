@@ -1,3 +1,4 @@
+
 (() => {
   "use strict";
 
@@ -116,9 +117,43 @@
       "status.text": "KWANDA Schools is under active development. The platform has working school and user workflows, while further refinement, testing and product development remain ongoing.",
       "status.note": "This case study describes the development project; it is not a claim that the product is fully launched or commercially deployed.",
 
-      "founder.eyebrow": "THE PERSON BEHIND THE PROJECT",
-      "founder.title": "Learning by building things that matter.",
-      "founder.text": "I'm Cyusa Eddy Fiston, an Information Technology student and founder of Kwanda Technologies. KWANDA Schools is part of my journey of learning software development through solving practical problems.",
+      "evidence.eyebrow": "10 / SYSTEM EVIDENCE",
+      "evidence.title": "The system in practice.",
+      "evidence.intro": "A selection of real interface screenshots showing the platform's administrative, academic and financial workflows.",
+      "evidence.item1.title": "Platform Operator Dashboard",
+      "evidence.item2.title": "School Administrator Dashboard",
+      "evidence.item3.title": "Student Records Management",
+      "evidence.item4.title": "Academic Management",
+      "evidence.item5.title": "Examinations and Marks",
+      "evidence.item6.title": "Finance and Fee Management",
+
+
+      "gallery.eyebrow": "10 / INSIDE THE PLATFORM",
+      "gallery.title": "The system in practice.",
+      "gallery.intro": "A selection of real interface screenshots showing the platform's administrative, academic and financial workflows.",
+      "gallery.item1": "Platform Operator Dashboard",
+      "gallery.item2": "School Administrator Dashboard",
+      "gallery.item3": "Student Records Management",
+      "gallery.item4": "Academic Management",
+      "gallery.item5": "Examinations and Marks",
+      "gallery.item6": "Finance and Fee Management",
+      "gallery.note": "Interface screenshots from the development environment. The platform remains under active development.",
+
+      "lightbox.description": "Enlarged view of a KWANDA Schools interface screenshot.",
+
+      "founder.contribution": "My work has included shaping the multi-tenant application structure, implementing role-based access, and developing student records, academic management and financial workflows. I also work on testing important behaviour, reviewing security boundaries and refining the platform as development progresses.",
+      "founder.approach": "This project is both a practical software development effort and an important part of my learning journey: understanding problems, building solutions, checking how they behave and improving them through continuous practice.",
+
+
+      "lightbox.title": "KWANDA Schools — System evidence",
+
+      "founder.eyebrow": "FOUNDER & ENGINEERING CONTRIBUTION",
+      "founder.title": "Turning a practical problem into a working platform.",
+      "founder.text": "I'm Cyusa Eddy Fiston, an Information Technology student and founder of Kwanda Technologies. I lead the development of KWANDA Schools, turning the needs of school administration into a practical software project.",
+      "founder.contribution.title": "My contribution",
+      "founder.contribution.text": "My hands-on work includes shaping the Django application and its multi-tenant structure, implementing role-based access, and developing student-record, academic and finance workflows. I also test important behaviours and refine the platform as it evolves.",
+      "founder.learning.title": "What the project is teaching me",
+      "founder.learning.text": "Building KWANDA Schools has given me practical experience in backend development, data organisation, access control, testing and improving a product through iteration.",
       "founder.cta": "More about me",
 
       "footer.eyebrow": "KWANDA TECHNOLOGIES",
@@ -240,9 +275,41 @@
       "status.text": "KWANDA Schools iracyatezwa imbere. Ifite imikorere y'ishuri n'abakoresha iri gukora, ariko kunoza, gupima no kongeramo ibindi biracyakomeje.",
       "status.note": "Iyi nyandiko isobanura umushinga uri kubakwa; ntivuga ko watangijwe burundu cyangwa ko watangiye gukorera ku isoko.",
 
-      "founder.eyebrow": "UWATANGIJE UYU MUSHINGA",
-      "founder.title": "Kwiga binyuze mu kubaka ibisubizo bifite akamaro.",
-      "founder.text": "Ndi Cyusa Eddy Fiston, umunyeshuri w'ikoranabuhanga akaba n'uwashinze Kwanda Technologies. KWANDA Schools ni umwe mu mishinga umfasha kwiga gukora porogaramu binyuze mu gukemura ibibazo bifatika.",
+      "evidence.eyebrow": "10 / IBIMENYETSO BYA SISITEMU",
+      "evidence.title": "Dore uko sisitemu ikora.",
+      "evidence.intro": "Amashusho yafashwe muri sisitemu agaragaza imikorere y'ubuyobozi, amasomo n'imari.",
+      "evidence.item1.title": "Urubuga rw'Umuyobozi wa Platform",
+      "evidence.item2.title": "Urubuga rw'Umuyobozi w'Ishuri",
+      "evidence.item3.title": "Imicungire y'Amakuru y'Abanyeshuri",
+      "evidence.item4.title": "Imicungire y'Amasomo",
+      "evidence.item5.title": "Ibizamini n'Amanota",
+      "evidence.item6.title": "Imicungire y'Imari n'amafaranga y'Ishuri",
+
+            "gallery.eyebrow": "10 / IMBERE MURI SISITEMU",
+      "gallery.title": "Uko sisitemu ikora mu bikorwa.",
+      "gallery.intro": "Amashusho nyakuri agaragaza imikorere y'ubuyobozi, amasomo n'imari muri uru rubuga.",
+      "gallery.item1": "Imbonerahamwe y'Umuyobozi wa Platform",
+      "gallery.item2": "Imbonerahamwe y'Umuyobozi w'Ishuri",
+      "gallery.item3": "Imicungire y'Amakuru y'Abanyeshuri",
+      "gallery.item4": "Imicungire y'Amasomo",
+      "gallery.item5": "Ibizamini n'Amanota",
+      "gallery.item6": "Imicungire y'Imari n'Amafaranga y'Ishuri",
+      "gallery.note": "Aya mashusho yafatiwe muri sisitemu iri gutezwa imbere. KWANDA Schools iracyakorwa.",
+
+      "lightbox.description": "Ishusho yaguwe y'urubuga rwa KWANDA Schools.",
+
+      "founder.contribution": "Mu byo nakoze harimo gutegura imiterere ya porogaramu yakira amashuri menshi atandukanye, gushyiraho uburenganzira bushingiye ku nshingano, no guteza imbere imicungire y'amakuru y'abanyeshuri, amasomo n'imari. Nanagerageza imikorere y'ingenzi, ngasuzuma umutekano w'uburyo amashuri atandukanywa, kandi nkomeza kunoza sisitemu uko iterambere rikomeza.",
+      "founder.approach": "Uyu mushinga ni igikorwa gifatika cyo guteza imbere porogaramu, unamfasha gukura mu bumenyi: gusobanukirwa ibibazo, kubaka ibisubizo, kugenzura uko bikora no kubinoza binyuze mu myitozo ihoraho.",
+
+      "lightbox.title": "KWANDA Schools — Amashusho ya sisitemu",
+
+      "founder.eyebrow": "UWASHINZE UYU MUSHINGA KANDI AKAWUBAKA",
+      "founder.title": "Guhindura ikibazo gifatika igisubizo cy'ikoranabuhanga.",
+      "founder.text": "Ndi Cyusa Eddy Fiston, umunyeshuri w'ikoranabuhanga akaba n'uwashinze Kwanda Technologies. Ni njye uyobora iterambere rya KWANDA Schools, mpindura ibikenewe mu micungire y'amashuri umushinga wa porogaramu ufatika.",
+      "founder.contribution.title": "Uruhare rwanjye",
+      "founder.contribution.text": "Mu byo nkora harimo kubaka porogaramu ya Django n'imiterere yayo itandukanya amashuri, gushyiraho uburenganzira bushingiye ku nshingano, no guteza imbere imikorere ijyanye n'amakuru y'abanyeshuri, amasomo n'imari. Nanagerageza imikorere y'ingenzi kandi nkomeza kunoza sisitemu uko igenda itera imbere.",
+      "founder.learning.title": "Ibyo uyu mushinga unyigisha",
+      "founder.learning.text": "Kubaka KWANDA Schools byampaye ubumenyi ngiro mu kubaka porogaramu zikorerwa kuri server, gutunganya amakuru, kugenzura uburenganzira, kugerageza imikorere no kunoza igicuruzwa mu byiciro.",
       "founder.cta": "Menya ibindi kuri njye",
 
       "footer.eyebrow": "KWANDA TECHNOLOGIES",
@@ -364,9 +431,41 @@
       "status.text": "KWANDA Schools est en cours de développement actif. La plateforme dispose de processus scolaires et utilisateurs fonctionnels, tandis que les améliorations, les tests et le développement du produit se poursuivent.",
       "status.note": "Cette étude de cas présente un projet en développement ; elle ne prétend pas que le produit est entièrement lancé ou commercialement déployé.",
 
-      "founder.eyebrow": "À L'ORIGINE DU PROJET",
-      "founder.title": "Apprendre en construisant des solutions utiles.",
-      "founder.text": "Je suis Cyusa Eddy Fiston, étudiant en technologies de l'information et fondateur de Kwanda Technologies. KWANDA Schools fait partie de mon parcours d'apprentissage du développement logiciel à travers la résolution de problèmes concrets.",
+      "evidence.eyebrow": "10 / PREUVES DU SYSTÈME",
+      "evidence.title": "Le système en pratique.",
+      "evidence.intro": "Une sélection de véritables captures d'écran montrant les interfaces et les processus administratifs, pédagogiques et financiers de la plateforme.",
+      "evidence.item1.title": "Tableau de bord de l'opérateur",
+      "evidence.item2.title": "Tableau de bord de l'administrateur scolaire",
+      "evidence.item3.title": "Gestion des dossiers des élèves",
+      "evidence.item4.title": "Gestion pédagogique",
+      "evidence.item5.title": "Examens et notes",
+      "evidence.item6.title": "Gestion des finances et des frais scolaires",
+
+            "gallery.eyebrow": "10 / AU CŒUR DE LA PLATEFORME",
+      "gallery.title": "La plateforme en pratique.",
+      "gallery.intro": "Une sélection de captures d'écran réelles présentant les processus administratifs, pédagogiques et financiers de la plateforme.",
+      "gallery.item1": "Tableau de bord de l'opérateur",
+      "gallery.item2": "Tableau de bord de l'administrateur scolaire",
+      "gallery.item3": "Gestion des dossiers des élèves",
+      "gallery.item4": "Gestion pédagogique",
+      "gallery.item5": "Examens et notes",
+      "gallery.item6": "Gestion des finances et des frais scolaires",
+      "gallery.note": "Captures d'écran issues de l'environnement de développement. La plateforme est toujours en cours de développement.",
+
+      "lightbox.description": "Vue agrandie d'une capture d'écran de KWANDA Schools.",
+
+      "founder.contribution": "Mon travail a notamment porté sur la structure multi-établissements de l'application, la mise en place des accès selon les rôles, ainsi que le développement des processus liés aux dossiers des élèves, à la gestion pédagogique et aux finances. Je participe également aux tests des fonctionnalités importantes, à la vérification des limites de sécurité et à l'amélioration continue de la plateforme.",
+      "founder.approach": "Ce projet est à la fois un travail concret de développement logiciel et une étape importante de mon apprentissage : comprendre les problèmes, construire des solutions, vérifier leur fonctionnement et les améliorer par une pratique continue.",
+
+      "lightbox.title": "KWANDA Schools — Preuves du système",
+
+      "founder.eyebrow": "FONDATEUR ET CONTRIBUTION TECHNIQUE",
+      "founder.title": "Transformer un problème concret en une plateforme fonctionnelle.",
+      "founder.text": "Je suis Cyusa Eddy Fiston, étudiant en technologies de l'information et fondateur de Kwanda Technologies. Je dirige le développement de KWANDA Schools en transformant les besoins de l'administration scolaire en un projet logiciel concret.",
+      "founder.contribution.title": "Ma contribution",
+      "founder.contribution.text": "Mon travail pratique comprend la conception de l'application Django et de sa structure multi-tenant, la mise en place des accès basés sur les rôles ainsi que le développement des processus liés aux dossiers des élèves, à la gestion pédagogique et aux finances. Je teste également les fonctionnalités importantes et améliore progressivement la plateforme.",
+      "founder.learning.title": "Ce que ce projet m'apprend",
+      "founder.learning.text": "La construction de KWANDA Schools m'apporte une expérience pratique en développement backend, organisation des données, contrôle des accès, tests et amélioration progressive d'un produit.",
       "founder.cta": "En savoir plus sur moi",
 
       "footer.eyebrow": "KWANDA TECHNOLOGIES",
@@ -433,10 +532,77 @@
     });
   });
 
+  /* ===================================================
+     SCREENSHOT LIGHTBOX
+     =================================================== */
+
+  const lightbox = document.getElementById("kwanda-lightbox");
+  const lightboxImage = document.getElementById("kwanda-lightbox-image");
+ const lightboxClose = lightbox?.querySelector("[data-gallery-close]");
+  const galleryTriggers = document.querySelectorAll("[data-gallery-open]");
+
+  let lastFocusedTrigger = null;
+
+  if (lightbox && lightboxImage) {
+    galleryTriggers.forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const sourceImage = trigger.querySelector("img");
+
+        if (!sourceImage) {
+          return;
+        }
+
+        lastFocusedTrigger = trigger;
+
+        lightboxImage.src = sourceImage.currentSrc || sourceImage.src;
+        lightboxImage.alt = sourceImage.alt || "KWANDA Schools screenshot";
+
+        if (typeof lightbox.showModal === "function") {
+          lightbox.showModal();
+
+          if (lightboxClose) {
+            lightboxClose.focus();
+          }
+        }
+      });
+    });
+
+    if (lightboxClose) {
+      lightboxClose.addEventListener("click", () => {
+        lightbox.close();
+      });
+    }
+
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) {
+        lightbox.close();
+      }
+    });
+
+    lightbox.addEventListener("close", () => {
+      lightboxImage.removeAttribute("src");
+      lightboxImage.alt = "";
+
+      if (lastFocusedTrigger) {
+        lastFocusedTrigger.focus();
+        lastFocusedTrigger = null;
+      }
+    });
+  }
+
+  /* ===================================================
+     FOOTER YEAR
+     =================================================== */
+
   const year = document.getElementById("current-year");
+
   if (year) {
     year.textContent = String(new Date().getFullYear());
   }
+
+  /* ===================================================
+     INITIALISE LANGUAGE
+     =================================================== */
 
   applyLanguage(getSavedLanguage());
 })();
